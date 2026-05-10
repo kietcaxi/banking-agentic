@@ -1,0 +1,42 @@
+[
+  {
+    "message": "How do I activate my new debit card I just received?",
+    "customer_id": "CUST-0001"
+  },
+  {
+    "message": "I made a transfer 2 hours ago but the money still hasn't arrived in the recipient's account. The reference is TX99821.",
+    "customer_id": "CUST-0002"
+  },
+  {
+    "message": "URGENT! I think my card has been stolen and someone is making unauthorized transactions. Please block it immediately!",
+    "customer_id": "CUST-0003"
+  },
+  {
+    "message": "Can my 16 year-old daughter open an account with you?",
+    "customer_id": "CUST-0004"
+  },
+  {
+    "message": "I want to cancel a transfer I just made by mistake.",
+    "customer_id": "CUST-0005"
+  },
+  {
+    "message": "The ATM swallowed my card and didn't give me my cash. ATM ID 4421 at Le Loi street.",
+    "customer_id": "CUST-0006"
+  },
+  {
+    "message": "Why can't I add this beneficiary to my transfer list?",
+    "customer_id": "CUST-0007"
+  },
+  {
+    "message": "My card is expiring next month, do I need to do anything?",
+    "customer_id": "CUST-0008"
+  },
+  {
+    "message": "I deposited cash at the branch this morning but my balance is still the same.",
+    "customer_id": "CUST-0009"
+  },
+  {
+    "message": "Apple Pay says my card is not eligible. Can you help me set it up?",
+    "customer_id": "CUST-0010"
+  }
+]
