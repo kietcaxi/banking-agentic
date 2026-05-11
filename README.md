@@ -34,12 +34,12 @@ giới hạn 1 GPU/tài khoản):
 
 ```
    ┌────────────────────────────────┐         ┌────────────────────────────────┐
-   │  Colab #1 (tài khoản A)        				│         │  Colab #2 (tài khoản B)        			 │
-   │  Notebook: Ollama-Pinggy.ipynb 				│         │  Notebook: Intent-server.ipynb 			 │
-   │                                				│         │                                			 │
-   │  • ollama serve (port 11434)   				│         │  • Lab 2 model (Unsloth/LoRA)  			 │
-   │  • gpt-oss:20b                 				│         │  • FastAPI /predict (port 8000)			 │
-   │  • Pinggy SSH tunnel           				│         │  • Pinggy SSH tunnel           			 │
+   │  Colab #1 (tài khoản A)        │         │  Colab #2 (tài khoản B)        			 │
+   │  Notebook: Ollama-Pinggy.ipynb │         │  Notebook: Intent-server.ipynb 			 │
+   │                                │         │                                			 │
+   │  • ollama serve (port 11434)   │         │  • Lab 2 model (Unsloth/LoRA)  			 │
+   │  • gpt-oss:20b                 │         │  • FastAPI /predict (port 8000)			 │
+   │  • Pinggy SSH tunnel           │         │  • Pinggy SSH tunnel           			 │
    └─────────────┬──────────────────┘         └────────────────┬───────────────┘
                  │ HTTPS /api/chat                             │ HTTPS /predict
                  ▼                                             ▼
